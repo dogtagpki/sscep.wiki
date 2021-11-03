@@ -5,3 +5,7 @@ This repository contains changes to SSCEP to support link:https://github.com/dog
 PKI-specific changes are stored in the following branches:
 
 * link:https://github.com/dogtagpki/sscep/tree/v0.10.0-pki[v0.10.0-pki] (based on link:https://github.com/certnanny/sscep/tree/v0.10.0[v0.10.0])
+
+= Building SSCEP =
+
+See link:Building-SSCEP[Building SSCEP].
