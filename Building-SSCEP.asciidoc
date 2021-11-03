@@ -3,9 +3,9 @@
 To build upstream SSCEP binaries:
 
 ----
-$ dnf install -y autoconf automake libtool openssl-devel
 $ git clone -b v0.9.0 https://github.com/certnanny/sscep.git
 $ cd sscep
+$ dnf install -y autoconf automake libtool openssl-devel
 $ ./bootstrap.sh
 $ ./configure
 $ make
