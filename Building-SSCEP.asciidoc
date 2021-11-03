@@ -10,15 +10,10 @@ $ ./bootstrap.sh
 $ ./configure
 $ make
 $ make install
+$ cp mkrequest /usr/local/bin
 ----
 
-The `sscep` executable will be installed in `/usr/local/bin`.
-
-The `mkrequest` will not be installed, but it can be used directly from SSCEP source directory:
-
-----
-$ <SSCEP source dir>/mkrequest
-----
+The `sscep` and `mkrequest` executables will be installed in `/usr/local/bin`.
 
 = Building Upstream SSCEP RPM Packages =
 
