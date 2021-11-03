@@ -15,3 +15,37 @@ diff ../sscep-org/sscep.c sscep.c
 > 	} else if (!strncmp(F_char, "sha512", 6)) {
 > 		fp_alg = (EVP_MD *)EVP_sha512();
 ----
+
+= Customizing Nonce Length =
+
+SSCEP can be modified to generate longer nonces by editing link:https://github.com/dogtagpki/sscep/blob/master/src/pkcs7.c[pkcs7.c]:
+
+----
+diff ../sscep-org/pkcs7.c pkcs7.c    
+36c36,37
+< 	s->sender_nonce_len = 16;
+---
+> //	s->sender_nonce_len = 16;
+> 	s->sender_nonce_len = 20;
+----
+
+= Customizing Certificate Request =
+
+SSCEP can be modified to generate SCEP requests using SHA2 algorithms by editing link:https://github.com/dogtagpki/sscep/blob/master/mkrequest[mkrequest]:
+
+----
+diff ../sscep-org/mkrequest mkrequest
+159a160,167
+> if [ "$4" ]; then
+> 	DIGEST=-$4
+> else
+> 	DIGEST=""
+> fi
+> 
+> echo "DIGEST=$DIGEST"
+> 
+161c169
+< openssl req -new -key $PREFIX.key -out $PREFIX.csr -config $CONFIG \
+---
+> openssl req -new -key $PREFIX.key $DIGEST -out $PREFIX.csr -config $CONFIG \
+----
