@@ -49,3 +49,15 @@ diff ../sscep-org/mkrequest mkrequest
 ---
 > openssl req -new -key $PREFIX.key $DIGEST -out $PREFIX.csr -config $CONFIG \
 ----
+
+= Customizing Error Handling =
+
+If necessary PKCS7 verification error can be ignored by modifying link:https://github.com/dogtagpki/sscep/blob/master/src/pkcs7.c[pkcs7.c]:
+
+----
+diff ../sscep-org/pkcs7.c pkcs7.c
+392c393
+< 		exit (SCEP_PKISTATUS_P7);
+---
+> 		//exit (SCEP_PKISTATUS_P7);
+----
