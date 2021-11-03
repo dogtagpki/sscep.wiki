@@ -29,7 +29,7 @@ diff ../sscep-org/pkcs7.c pkcs7.c
 > 	s->sender_nonce_len = 20;
 ----
 
-= Customizing Certificate Request =
+= Customizing SCEP Request =
 
 SSCEP can be modified to generate SCEP requests using SHA2 algorithms by editing link:https://github.com/dogtagpki/sscep/blob/master/mkrequest[mkrequest]:
 
