@@ -12,5 +12,4 @@ Fedora builds are available from link:https://copr.fedorainfracloud.org/coprs/g/
 
 = Documentation =
 
-* link:User-Guide[User Guide]
 * link:Development-Guide[Development Guide]
