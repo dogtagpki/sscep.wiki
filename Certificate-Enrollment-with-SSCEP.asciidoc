@@ -1,4 +1,4 @@
-= Installation =
+= Installing SSCEP =
 
 ----
 $ dnf copr enable @pki/sscep
