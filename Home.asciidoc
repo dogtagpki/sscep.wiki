@@ -8,8 +8,15 @@ PKI-specific changes are stored in the following branches:
 
 = Releases =
 
-Fedora builds are available from link:https://copr.fedorainfracloud.org/coprs/g/pki/master[@pki/master] COPR repository.
+Fedora/EPEL/CentOS packages are available from:
+
+* link:https://copr.fedorainfracloud.org/coprs/g/pki/sscep[@pki/sscep]
+
+Container images are available from:
+
+* link:https://quay.io/repository/dogtagpki/sscep[quay.io/repository/dogtagpki/sscep]
 
 = Documentation =
 
+* link:User-Guide[User Guide]
 * link:Development-Guide[Development Guide]
